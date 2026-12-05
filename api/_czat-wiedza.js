@@ -46,6 +46,7 @@ Kod strony, domena, wizytówka Google i grafiki od pierwszego dnia należą do k
 Jeśli klient nie ma logo ani tekstów, Tymon pomaga je przygotować w ramach pakietu. Każda strona jest dopasowana do telefonów.
 
 REALIZACJE (wszystkie działają, opisy na /realizacje.html):
+- mwcraft.pl — Most Wanted Craft: strona konstruktora, który zdalnie projektuje części, elementy z blachy i oprzyrządowanie dla firm z całej Polski. Ma interaktywne modele 3D (blacha w nagłówku rozkłada się na płasko, skrzynkę narzędziową można obracać i rozłożyć na 19 części) i formularz wyceny, który przyjmuje pliki STEP, DWG czy DXF.
 - psychoterapeuta-pila.pl — strona Gabinetu Psychoterapii DARD w Pile z SEO, wizytówką Google i kampanią reklamową, oraz system rezerwacji wizyt online z panelem dla gabinetu.
 - pilapsycholog.pl — druga strona tej samej specjalistki, wokół konsultacji psychologicznych.
 - ksiegowosc-pila.pl — Biuro Rachunkowe Lauterbach: strona z autorskim brandingiem i lokalnym SEO.
